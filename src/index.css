@@ -1,0 +1,86 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Jetons de couleur : clairs par défaut, redéfinis en mode sombre. */
+@theme {
+  --color-bg: #f4f6fa;
+  --color-surface: #ffffff;
+  --color-surface-2: #eef1f6;
+  --color-line: #dfe4ec;
+  --color-ink: #0f172a;
+  --color-muted: #5b6577;
+  --color-accent: #0f766e;
+  --color-accent-soft: #ccfbf1;
+  --color-warn: #b45309;
+  --color-warn-soft: #fef3c7;
+  --color-danger: #b91c1c;
+  --color-danger-soft: #fee2e2;
+  --color-ok: #15803d;
+  --color-ok-soft: #dcfce7;
+  --color-easy: #0ea5e9;
+  --color-moderate: #f59e0b;
+  --color-hard: #e11d48;
+  --color-series-1: #2a78d6;
+  --color-series-2: #eb6834;
+  --color-series-3: #1baf7a;
+  --color-planned: #b8c0cc;
+  --color-seq-1: #9fd3cf;
+  --color-seq-2: #2a9d93;
+  --color-seq-3: #0b5550;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.dark {
+  --color-bg: #0b1220;
+  --color-surface: #121b2d;
+  --color-surface-2: #1a253a;
+  --color-line: #26324a;
+  --color-ink: #e6ebf3;
+  --color-muted: #94a1b8;
+  --color-accent: #2dd4bf;
+  --color-accent-soft: #10302f;
+  --color-warn: #fbbf24;
+  --color-warn-soft: #3a2a0c;
+  --color-danger: #f87171;
+  --color-danger-soft: #3b1414;
+  --color-ok: #4ade80;
+  --color-ok-soft: #0f2e1b;
+  --color-series-1: #3987e5;
+  --color-series-2: #d95926;
+  --color-series-3: #199e70;
+  --color-planned: #3a465c;
+  --color-seq-1: #1f5a56;
+  --color-seq-2: #2a9d93;
+  --color-seq-3: #8fe0d8;
+}
+
+html,
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-sans);
+  min-height: 100dvh;
+}
+
+input,
+select,
+textarea {
+  font-size: 16px; /* évite le zoom automatique sur iOS */
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+input[type='range'] {
+  accent-color: var(--color-accent);
+}

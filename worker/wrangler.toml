@@ -1,0 +1,15 @@
+# Service d'authentification Strava (Cloudflare Workers, offre gratuite suffisante).
+# Le secret n'est JAMAIS écrit ici : il est défini avec « npx wrangler secret put STRAVA_CLIENT_SECRET ».
+name = "marathon-nantes-strava-auth"
+main = "src/index.ts"
+compatibility_date = "2026-10-01"
+workers_dev = true
+
+[vars]
+# Identifiant public de votre application Strava (https://www.strava.com/settings/api).
+STRAVA_CLIENT_ID = ""
+# Origines autorisées à appeler le service.
+ALLOWED_ORIGINS = "https://hugo801104.github.io,http://localhost:5173,http://localhost:5195,http://localhost:4195"
+
+[observability]
+enabled = false

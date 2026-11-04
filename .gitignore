@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.local
+.wrangler/
+worker/.dev.vars
+test-results/
+tests/e2e/screenshots/
+# Sauvegardes personnelles : ne jamais les publier
+*.backup.json
+marathon-sauvegarde-*.json
